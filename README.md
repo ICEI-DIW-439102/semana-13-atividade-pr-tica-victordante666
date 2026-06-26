@@ -1,24 +1,45 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/_2wsftuC)
-
-# Trabalho Prático - Semana 14
-
-A partir dos dados que você tem no seu projeto, vamos trabalhar formas de apresentação que representem de forma clara e interativa essas informações. Você poderá usar gráficos (barra, linha, pizza), mapas, calendários ou outras formas de visualização. Seu desafio é entregar uma página Web que organize, processe e exiba os dados de forma compreensível e esteticamente agradável.
-
-Com base nos tipos de projetos escohidos, você deve propor **visualizações que estimulem a interpretação, agrupamento e exibição criativa dos dados**, trabalhando tanto a lógica quanto o design da aplicação.
-
-Sugerimos o uso das seguintes ferramentas acessíveis: [FullCalendar](https://fullcalendar.io/), [Chart.js](https://www.chartjs.org/), [Mapbox](https://docs.mapbox.com/api/), para citar algumas.
+# GameWiki - Semana 13
 
 ## Informações do trabalho
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- **Nome:** Victor Dante Fonseca Oliveira
+- **Matrícula:**909385
+- **Proposta de projeto escolhida:** GameWiki — catálogo de jogos
+- **Breve descrição:** Projeto que consome dados de um JSON Server local e exibe cards de jogos na Home, com página de detalhes acessada via QueryString.
 
-**Print da tela com a implementação**
+## Estrutura do db.json
 
-<< Coloque aqui uma breve explicação da implementação feita nessa etapa>>
+| Coleção | Descrição |
+|---|---|
+| `jogos` | Coleção principal com 10 jogos, cada um com título, descrição, imagem, categoria, preço, tags e destaque |
+| `categorias` | Lista das 5 categorias possíveis dos jogos |
 
-<<  COLOQUE A IMAGEM TELA 1 AQUI >>
+### Exemplo de item (jogo):
+```json
+{
+  "id": 1,
+  "titulo": "The Legend of Zelda: Breath of the Wild",
+  "descricaoCurta": "Aventura em mundo aberto no reino de Hyrule.",
+  "descricaoCompleta": "Um dos maiores jogos de mundo aberto já criados.",
+  "imagem": "https://...",
+  "categoria": "Aventura",
+  "preco": 299.90,
+  "tags": ["mundo aberto", "nintendo", "fantasia"],
+  "destaque": true,
+  "desenvolvedora": "Nintendo",
+  "ano": 2017
+}
+## Print da tela com a implementação
 
-<<  COLOQUE A IMAGEM TELA 2 AQUI >>
+Home com carrossel de destaques e cards de todos os jogos carregados via Fetch API do JSON Server.
+Página de detalhes exibindo imagem, informações completas e tags do jogo selecionado via QueryString.
+
+
+
+![Home](assets/Prints/Home.jpeg)
+
+
+
+
+
+![Detalhes](assets/Prints/detalhes.jpeg)
