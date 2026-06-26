@@ -36,10 +36,9 @@ Página de detalhes exibindo imagem, informações completas e tags do jogo sele
 
 
 
-![Home](assets/Prints/Home.jpeg)
+![Home](public/assets/Prints/Home.jpeg)
 
 
 
 
-
-![Detalhes](assets/Prints/detalhes.jpeg)
+![Detalhes](public/assets/Prints/detalhes.jpeg)
